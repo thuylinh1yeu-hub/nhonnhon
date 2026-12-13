@@ -86,8 +86,8 @@ Robot: extra eyes, mouth, extra limbs, missing limbs, mirrored scratch, duplicat
 | ID | Model/version | Seed (nếu có) | File / version | Duyệt |
 |---|---|---|---|---|
 | R01-FRONT | ChatGPT Image Generation | — | R01_front_v001.png | Approved by owner in chat |
-| R01-34 | ChatGPT Image Generation | — | R01_34_v001.png | Rendered in chat; awaiting approval |
-| R01-SIDE | — | — | R01_left_v001.png | Pending |
+| R01-34 | ChatGPT Image Generation | — | R01_34_v001.png | Approved by owner in chat |
+| R01-SIDE | ChatGPT Image Generation | — | R01_left_v001.png | Rendered in chat; awaiting approval |
 | R01-BACK | — | — | R01_back_v001.png | Pending |
 | E01-WIDE | — | — | E01_wide_v001.png | Pending |
 | E01-MEDIUM | — | — | E01_medium_v001.png | Pending |
@@ -99,3 +99,6 @@ Robot: extra eyes, mouth, extra limbs, missing limbs, mirrored scratch, duplicat
 
 - R01-FRONT v001: owner approved in chat.
 - R01-34 v001: rendered 2026-12-13 using R01-FRONT as visual reference; pending owner approval. Image remains in chat, not committed to public repo. Next: R01-SIDE after approval.
+
+- R01-34 v001: owner approved in chat.
+- R01-SIDE v001: rendered 2026-12-13 from approved character references; pending owner approval. Image remains in chat, not committed to public repo. Next: R01-BACK after approval.

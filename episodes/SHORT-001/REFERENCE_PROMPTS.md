@@ -93,7 +93,7 @@ Robot: extra eyes, mouth, extra limbs, missing limbs, mirrored scratch, duplicat
 | E01-MEDIUM | ChatGPT Image Generation | — | E01_medium_v001.png | Approved by owner in chat |
 | E01-MACRO | ChatGPT Image Generation | — | E01_macro_v001.png | Approved by owner in chat |
 | E01-ALT | ChatGPT Image Generation | — | E01_alt_v001.png | Approved by owner in chat |
-| E01-LIGHT | ChatGPT Image Generation | — | E01_light_v001.png | Rendered in chat; awaiting approval |
+| E01-LIGHT | ChatGPT Image Generation | — | E01_light_v001.png | Approved by owner in chat |
 
 - R01-FRONT v001: rendered 2026-12-13 in ChatGPT. Image remains in the conversation, not committed to the public repository. Awaiting owner approval before creating other views.
 
@@ -128,3 +128,5 @@ Robot: extra eyes, mouth, extra limbs, missing limbs, mirrored scratch, duplicat
 
 - E01-ALT v001: owner approved in chat.
 - E01-LIGHT v001: rendered in chat as a lighting study. Pending owner approval. Warm key from screen right, cool ambient fill, elongated shadows toward left. QA: framing resembles E01-ALT rather than exact master framing; small shoots remain at stem base, omit in final keyframes. Use as lighting reference only; E01-WIDE v002 remains master geometry. Environment 5/5 rendered, 4/5 approved. Image files remain in chat, not committed to repository.
+
+- E01-LIGHT v001: owner approved in chat. All nine core reference views approved (R01 4/4, E01 5/5). E01-WIDE v002 remains master geometry; E01-LIGHT is lighting-only. In S01–S04 use dry leaves and soil before the drop lands, no extra shoots, moss or vines; keep two leaves and fixed dawn direction. Next: S01 keyframe, then S02–S06. Image files remain in chat; only the production log is committed.

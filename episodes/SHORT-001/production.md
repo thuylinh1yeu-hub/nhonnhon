@@ -1,11 +1,12 @@
 # SHORT-001 — Chú robot và mầm xanh
-Trạng thái: GENERATING — 9/9 ảnh tham chiếu đã duyệt; S01 composite v004 đã được chủ dự án duyệt; S02 composite v004 đã duyệt; S03 v001 đã duyệt; S04 v001 đã duyệt; S05 v001 đã được chủ dự án duyệt với lưu ý QA; 5/6 keyframe được duyệt. Định dạng: truyện gốc không lời, 30 giây, 9:16. Mục tiêu: thử cảm xúc thị giác và khả năng nhất quán nhân vật.
+Trạng thái: GENERATING — 9/9 ảnh tham chiếu và 6/6 keyframe đã được chủ dự án duyệt trong chat; giai đoạn D Image-to-Video, 6/6 prompt chuyển động đã soạn; 0/6 clip đã render. Định dạng: truyện gốc không lời, 30 giây, 9:16. Mục tiêu: thử cảm xúc thị giác và khả năng nhất quán nhân vật.
 ## Câu chuyện
 Giữa đô thị bỏ hoang, robot nhỏ tìm thấy mầm cây đang héo. Nó che nắng và trao giọt nước cuối cùng. Mầm hồi phục; robot nhìn về phía bình minh.
 ## Hồ sơ thiết kế
 - [Character Reference Sheet R01](CHARACTER_REFERENCE.md)
 - [Environment Reference Sheet E01](ENVIRONMENT_REFERENCE.md)
 - [9 prompt reference](REFERENCE_PROMPTS.md)
+- [Giai đoạn D: Image-to-Video](IMAGE_TO_VIDEO.md)
 
 ## Reference lock (tạo và duyệt trước các shot)
 R01: small rounded ivory service robot, single cyan circular eye centered on black visor, two short arms, two stubby legs, one orange scratch on left shoulder, no text, no logo.
@@ -55,7 +56,7 @@ Kịch bản/prompt gốc được soạn cho dự án; ảnh tham chiếu và �
 | S03 | Approved by owner in chat with QA caveats | v001 |
 | S04 | Approved by owner in chat with QA caveats | v001 |
 | S05 | Approved by owner in chat with QA caveats | v001 |
-| S06 | Pending | — |
+| S06 | Approved by owner in chat | v001 |
 
 S01 QA 2026-12-13: all three generated drafts fail the approved R01 identity and wide establishing composition. Robot appears oversized and cropped in foreground; incorrect side lighting rings/visor, panel design and accessories in drafts. Do not use any as official keyframe. Next attempt must use actual approved R01-FRONT/34 and E01-WIDE v002 inputs, keep full-body robot small in middle distance, two dry leaves in foreground, no extra shoots, no text; do not use rejected drafts as visual reference. Consider separate character/environment compositing or a controlled 3D workflow if identity continues to drift. No image files uploaded to repository.
 
@@ -83,3 +84,6 @@ S01 QA 2026-12-13: all three generated drafts fail the approved R01 identity and
 - S05 v001 (20–25s), 2026-12-13: generated vertical 9:16 close-up in chat. Two main leaves in focus, wet soil around stem, R01 softly blurred behind, warm dawn from right. QA caveats: extra thin green shoots at the base and multiple droplets on leaves / excess wetness are visible, inconsistent with the single-drop action and clean E01 master. Candidate awaiting owner review; avoid new growth and keep moisture localized during animation. 5/6 keyframes have candidates or approval, 4/6 approved. Image remains in chat; no image files committed.
 
 - S05 v001: owner approved in chat after QA caveats disclosed. Next S06: medium-wide shot of R01 seated beside the same two-leaf seedling, looking toward dawn; preserve E01-WIDE v002 geometry, warm light from right, no new growth or extra shoots. S05 excess moisture and extra shoots remain documented. Images remain in chat, not committed.
+
+- S06 v001: generated seated robot beside seedling in chat; owner approved before starting phase D. Some minor design/pose differences and small plant details may remain; use approved frame and keep motion subtle. Image not committed.
+- Phase D started: 6/6 keyframes approved, 6/6 motion prompts prepared in IMAGE_TO_VIDEO.md with shot beats, audio cues, and QA/fallbacks. No video clips rendered, no provider selected or paid API configured. Next: render and review S01 take01 using approved S01 composite v004. Image and video assets remain local/chat, not uploaded to public repository.

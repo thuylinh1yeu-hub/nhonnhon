@@ -1,5 +1,5 @@
 # SHORT-001 — Chú robot và mầm xanh
-Trạng thái: GENERATING — 9/9 ảnh tham chiếu đã duyệt; S01 composite v004 đã được chủ dự án duyệt; S02 composite v004 đã duyệt; S03 v001 đã tạo, cần kiểm tra continuity; 2/6 keyframe được duyệt. Định dạng: truyện gốc không lời, 30 giây, 9:16. Mục tiêu: thử cảm xúc thị giác và khả năng nhất quán nhân vật.
+Trạng thái: GENERATING — 9/9 ảnh tham chiếu đã duyệt; S01 composite v004 đã được chủ dự án duyệt; S02 composite v004 đã duyệt; S03 v001 đã được chủ dự án duyệt với lưu ý QA; 3/6 keyframe được duyệt. Định dạng: truyện gốc không lời, 30 giây, 9:16. Mục tiêu: thử cảm xúc thị giác và khả năng nhất quán nhân vật.
 ## Câu chuyện
 Giữa đô thị bỏ hoang, robot nhỏ tìm thấy mầm cây đang héo. Nó che nắng và trao giọt nước cuối cùng. Mầm hồi phục; robot nhìn về phía bình minh.
 ## Hồ sơ thiết kế
@@ -52,7 +52,7 @@ Kịch bản/prompt gốc được soạn cho dự án; ảnh tham chiếu và �
 |---|---|---|
 | S01 | Approved by owner in chat | v004 (composite) |
 | S02 | Approved by owner in chat | v004 (composite) |
-| S03 | Rendered; awaiting review with QA caveats | v001 |
+| S03 | Approved by owner in chat with QA caveats | v001 |
 | S04–S06 | Pending | — |
 
 S01 QA 2026-12-13: all three generated drafts fail the approved R01 identity and wide establishing composition. Robot appears oversized and cropped in foreground; incorrect side lighting rings/visor, panel design and accessories in drafts. Do not use any as official keyframe. Next attempt must use actual approved R01-FRONT/34 and E01-WIDE v002 inputs, keep full-body robot small in middle distance, two dry leaves in foreground, no extra shoots, no text; do not use rejected drafts as visual reference. Consider separate character/environment compositing or a controlled 3D workflow if identity continues to drift. No image files uploaded to repository.
@@ -71,3 +71,5 @@ S01 QA 2026-12-13: all three generated drafts fail the approved R01 identity and
 
 - S02 composite v004: owner approved in chat; locked for production.
 - S03 v001 (10–15s), 2026-12-13: generated vertical keyframe in chat, using the accepted kneeling pose and E01 visual references. Robot holds a small clear vial and opens its brass-colored cap. QA: water volume is visibly greater than one drop; small additional shoots at plant base recur, and the shoulder/neck design retains accepted pose differences. Candidate requires owner review or correction; not approved. Vial and cap are proposed new prop design; keep consistent with S04 if accepted. No image files committed. 2/6 keyframes approved; 3/6 have candidates or approval.
+
+- S03 v001: owner accepted in chat after QA caveats disclosed. Lock the clear glass vial and brass-colored cap as prop reference for S04; show exactly one falling drop and omit extra shoots in S04. Existing S03 water volume and shoulder/neck differences remain noted. Next: S04 keyframe. Images remain in chat, not committed.

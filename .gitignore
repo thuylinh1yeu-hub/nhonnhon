@@ -1,0 +1,14 @@
+# Local production media and secrets
+/assets/
+/exports/
+/work/
+/.env
+.env.*
+!.env.example
+*.mp4
+*.mov
+*.wav
+*.psd
+*.blend
+.DS_Store
+Thumbs.db

@@ -1,0 +1,12 @@
+# Checklist duyệt và xuất bản
+- [ ] Hook dễ hiểu trong 3 giây đầu; câu chuyện có kết.
+- [ ] Không có méo hình, nhấp nháy, vật thể biến mất, thay đổi nhân vật ngoài ý muốn.
+- [ ] Không có khung đen, watermark ngoài ý muốn, phụ đề sai hoặc tràn vùng an toàn.
+- [ ] Âm thanh sạch, đồng bộ; xem thử khi tắt tiếng và trên điện thoại.
+- [ ] Kiểm tra sự thật nếu video có tuyên bố thực tế.
+- [ ] Có hồ sơ nguồn, giấy phép nhạc/ảnh/SFX/giọng nói và điều khoản sử dụng thương mại của công cụ.
+- [ ] Không lộ thông tin cá nhân hoặc bí mật; xin phép người có thể nhận diện khi cần.
+- [ ] Kiểm tra yêu cầu gắn nhãn nội dung AI của nền tảng; mô tả trung thực.
+- [ ] Xuất MP4, lưu master cục bộ, xem lại toàn bộ bản xuất.
+- [ ] Chủ dự án duyệt tiêu đề, mô tả, thumbnail và lịch đăng.
+- [ ] Sau đăng: ghi URL và số liệu 24h, 7 ngày vào metrics.csv.

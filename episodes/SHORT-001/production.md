@@ -1,0 +1,43 @@
+# SHORT-001 — Chú robot và mầm xanh
+Trạng thái: STORYBOARD — chưa tạo ảnh hay video. Định dạng: truyện gốc không lời, 30 giây, 9:16. Mục tiêu: thử cảm xúc thị giác và khả năng nhất quán nhân vật.
+## Câu chuyện
+Giữa đô thị bỏ hoang, robot nhỏ tìm thấy mầm cây đang héo. Nó che nắng và trao giọt nước cuối cùng. Mầm hồi phục; robot nhìn về phía bình minh.
+## Reference lock (tạo và duyệt trước các shot)
+R01: small rounded ivory service robot, single cyan circular eye centered on black visor, two short arms, two stubby legs, one orange scratch on left shoulder, no text, no logo.
+E01: abandoned futuristic city, cracked concrete, muted teal-gray palette, sparse dust, small green seedling rooted in crack, warm dawn sunlight from screen right.
+Phong cách: original stylized 3D animated short, soft cinematic lighting, tactile matte surfaces, vertical 9:16. R01 reference prompt: "Full-body front and separate three-quarter reference of a small rounded ivory service robot, single cyan circular eye centered on black visor, two short arms, two stubby legs, orange scratch on left shoulder, neutral background, original stylized 3D animation, no text, no logo." Tạo reference riêng cho từng góc nếu công cụ gặp lỗi.
+## Shot list và prompt (tiếng Anh để tái sử dụng)
+Dùng ảnh R01 và E01 đã duyệt làm reference ở mọi shot. Gắn mô tả R01/E01 ở trên vào từng prompt ảnh nếu công cụ không hỗ trợ reference. Negative chung: duplicate robot, extra limbs, changing eye, missing shoulder scratch, warped geometry, flicker, unwanted text, watermark.
+### S01 | 00–05s | Hook
+- Image: "Wide vertical establishing shot, R01 small in abandoned city E01, vivid green seedling visible in foreground crack, warm dawn from right, stylized 3D cinematic animation, 9:16."
+- Video: "Slow push-in toward the vivid green seedling, robot notices and stops in background, drifting dust only, preserve robot and seedling identity."
+- Audio: wind, one soft mechanical footstep; hard cut.
+### S02 | 05–10s | Phát hiện
+- Image: "Medium close shot, R01 kneeling beside the wilted seedling in E01, cyan eye reflecting green leaves, orange scratch visible, shallow depth of field, 9:16."
+- Video: "Robot gently tilts head and leans closer, locked camera, leaves tremble slightly, keep eye and limbs stable."
+- Audio: subtle servo, soft leaf rustle.
+### S03 | 10–15s | Lựa chọn
+- Image: "Close-up of R01 holding a tiny clear water vial above the cracked ground, one drop inside, wilted seedling below, warm side lighting, 9:16."
+- Video: "Robot carefully tips the vial, one water droplet gathers at the lip, slow macro camera, keep hand and vial geometry stable."
+- Audio: quiet glass movement; music builds.
+### S04 | 15–20s | Cao trào
+- Image: "Macro of a single droplet at the vial lip directly above dark soil and roots of E01 seedling, robot arm partially visible, golden rim light, 9:16."
+- Video: "Single droplet falls into soil and is absorbed, camera remains still, realistic water motion, no sudden growth or morphing."
+- Audio: distinct water drop, gentle musical accent.
+### S05 | 20–25s | Hồi phục
+- Image: "Close-up of the same seedling, two small green leaves slightly drooping, damp soil, R01 softly blurred behind, dawn glow, 9:16."
+- Video: "Leaves gradually lift a little in a stylized fictional recovery, subtle focus shift to R01, no new leaves or change in plant identity."
+- Audio: soft breeze, rising warm chord.
+### S06 | 25–30s | Kết
+- Image: "Medium wide vertical shot, R01 seated next to the same upright seedling in E01, golden dawn on the right, peaceful composition, 9:16."
+- Video: "Slow pull-back as robot looks toward sunrise, seedling gently sways, stable identity, end on a calm held frame."
+- Audio: wind fades and music resolves.
+## Dựng
+6 clip × 5 giây = 30 giây; cắt tại 05/10/15/20/25. Không thoại, không chữ bắt buộc; thêm fade âm thanh cuối. Xuất 1080x1920 MP4, 30fps.
+## Metadata nháp
+Title EN: The Last Drop | AI Animated Short
+Title VI: Giọt nước cuối cùng | Phim ngắn AI
+Description: An original fictional AI-assisted animated short about a tiny robot and a seedling. / Một câu chuyện hư cấu ngắn về robot nhỏ và mầm xanh.
+Thumbnail: robot nhìn mầm xanh, tương phản xanh lá và nền xám, không cần chữ.
+## Quyền sử dụng và QA
+Kịch bản/prompt gốc được soạn cho dự án; chưa có asset đã render, chưa có nhạc được cấp phép. Ghi từng nguồn/model và điều khoản thương mại trước khi dùng. Đây là hư cấu, không phải mô phỏng sinh học. Chưa duyệt/đăng; dùng checklist của dự án.

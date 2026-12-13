@@ -85,7 +85,7 @@ Robot: extra eyes, mouth, extra limbs, missing limbs, mirrored scratch, duplicat
 ## Nhật ký duyệt
 | ID | Model/version | Seed (nếu có) | File / version | Duyệt |
 |---|---|---|---|---|
-| R01-FRONT | — | — | R01_front_v001.png | Pending |
+| R01-FRONT | ChatGPT Image Generation | — | R01_front_v001.png | Rendered in chat; awaiting approval |
 | R01-34 | — | — | R01_34_v001.png | Pending |
 | R01-SIDE | — | — | R01_left_v001.png | Pending |
 | R01-BACK | — | — | R01_back_v001.png | Pending |
@@ -94,3 +94,5 @@ Robot: extra eyes, mouth, extra limbs, missing limbs, mirrored scratch, duplicat
 | E01-MACRO | — | — | E01_macro_v001.png | Pending |
 | E01-ALT | — | — | E01_alt_v001.png | Pending |
 | E01-LIGHT | — | — | E01_light_v001.png | Pending |
+
+- R01-FRONT v001: rendered 2026-12-13 in ChatGPT. Image remains in the conversation, not committed to the public repository. Awaiting owner approval before creating other views.

@@ -92,7 +92,7 @@ Robot: extra eyes, mouth, extra limbs, missing limbs, mirrored scratch, duplicat
 | E01-WIDE | ChatGPT Image Generation | — | E01_wide_v002.png | Approved by owner in chat |
 | E01-MEDIUM | ChatGPT Image Generation | — | E01_medium_v001.png | Approved by owner in chat |
 | E01-MACRO | ChatGPT Image Generation | — | E01_macro_v001.png | Approved by owner in chat |
-| E01-ALT | — | — | E01_alt_v001.png | Pending |
+| E01-ALT | ChatGPT Image Generation | — | E01_alt_v001.png | Rendered in chat; awaiting approval |
 | E01-LIGHT | — | — | E01_light_v001.png | Pending |
 
 - R01-FRONT v001: rendered 2026-12-13 in ChatGPT. Image remains in the conversation, not committed to the public repository. Awaiting owner approval before creating other views.
@@ -123,3 +123,5 @@ Robot: extra eyes, mouth, extra limbs, missing limbs, mirrored scratch, duplicat
 - E01-MACRO v001: rendered in chat on 2026-12-13 using approved environment views. Pending owner approval. QA: visible dew droplets and small green shoots at the base persist from medium reference; for pre-watering S04, prefer a dry variant without droplets or extra shoots. Environment progress 3/5 rendered, 2/5 approved. Images remain in chat, not committed. Next E01-ALT after approval or correction.
 
 - E01-MACRO v001: owner approved in chat. Environment reference progress 3/5 approved. Pre-watering shots should use dry leaves and soil, without extra shoots, as noted in QA. Next: E01-ALT using approved E01-WIDE v002 and E01-MEDIUM v001. Images remain in chat, not committed to repo.
+
+- E01-ALT v001: rendered in chat on 2026-12-13 using E01-WIDE v002 and E01-MEDIUM v001 as visual references. Pending owner approval. QA: approximate alternate leftward camera framing; exact 30-degree camera geometry cannot be verified from generated images. Minor green shoots at plant base remain; omit these in shot production for continuity with the master. Environment progress 4/5 rendered, 3/5 approved. Image remains in chat, not committed to repo. Next: E01-LIGHT after approval.

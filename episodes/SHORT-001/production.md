@@ -1,5 +1,5 @@
 # SHORT-001 — Chú robot và mầm xanh
-Trạng thái: STORYBOARD — hồ sơ thiết kế và 9 prompt reference đã soạn, chờ render và duyệt; chưa tạo ảnh hay video. Định dạng: truyện gốc không lời, 30 giây, 9:16. Mục tiêu: thử cảm xúc thị giác và khả năng nhất quán nhân vật.
+Trạng thái: GENERATING — 9/9 ảnh tham chiếu đã duyệt; S01 đã thử tạo 3 lần nhưng chưa đạt QA; 0/6 keyframe được duyệt. Định dạng: truyện gốc không lời, 30 giây, 9:16. Mục tiêu: thử cảm xúc thị giác và khả năng nhất quán nhân vật.
 ## Câu chuyện
 Giữa đô thị bỏ hoang, robot nhỏ tìm thấy mầm cây đang héo. Nó che nắng và trao giọt nước cuối cùng. Mầm hồi phục; robot nhìn về phía bình minh.
 ## Hồ sơ thiết kế
@@ -45,4 +45,12 @@ Title VI: Giọt nước cuối cùng | Phim ngắn AI
 Description: An original fictional AI-assisted animated short about a tiny robot and a seedling. / Một câu chuyện hư cấu ngắn về robot nhỏ và mầm xanh.
 Thumbnail: robot nhìn mầm xanh, tương phản xanh lá và nền xám, không cần chữ.
 ## Quyền sử dụng và QA
-Kịch bản/prompt gốc được soạn cho dự án; chưa có asset đã render, chưa có nhạc được cấp phép. Ghi từng nguồn/model và điều khoản thương mại trước khi dùng. Đây là hư cấu, không phải mô phỏng sinh học. Chưa duyệt/đăng; dùng checklist của dự án.
+Kịch bản/prompt gốc được soạn cho dự án; ảnh tham chiếu và ảnh thử được render trong chat, chưa commit file ảnh; chưa có nhạc được cấp phép. Ghi từng nguồn/model và điều khoản thương mại trước khi dùng. Đây là hư cấu, không phải mô phỏng sinh học. Chưa duyệt/đăng; dùng checklist của dự án.
+
+## Keyframe production log
+| Shot | Status | Version |
+|---|---|---|
+| S01 | QA failed; retry required | 3 draft attempts |
+| S02–S06 | Pending | — |
+
+S01 QA 2026-12-13: all three generated drafts fail the approved R01 identity and wide establishing composition. Robot appears oversized and cropped in foreground; incorrect side lighting rings/visor, panel design and accessories in drafts. Do not use any as official keyframe. Next attempt must use actual approved R01-FRONT/34 and E01-WIDE v002 inputs, keep full-body robot small in middle distance, two dry leaves in foreground, no extra shoots, no text; do not use rejected drafts as visual reference. Consider separate character/environment compositing or a controlled 3D workflow if identity continues to drift. No image files uploaded to repository.

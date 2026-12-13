@@ -88,7 +88,7 @@ Robot: extra eyes, mouth, extra limbs, missing limbs, mirrored scratch, duplicat
 | R01-FRONT | ChatGPT Image Generation | — | R01_front_v001.png | Approved by owner in chat |
 | R01-34 | ChatGPT Image Generation | — | R01_34_v001.png | Approved by owner in chat |
 | R01-SIDE | ChatGPT Image Generation | — | R01_left_v001.png | Approved by owner in chat |
-| R01-BACK | ChatGPT Image Generation | — | R01_back_v001.png | Rendered in chat; awaiting approval |
+| R01-BACK | ChatGPT Image Generation | — | R01_back_v001.png | Approved by owner in chat |
 | E01-WIDE | — | — | E01_wide_v001.png | Pending |
 | E01-MEDIUM | — | — | E01_medium_v001.png | Pending |
 | E01-MACRO | — | — | E01_macro_v001.png | Pending |
@@ -106,3 +106,5 @@ Robot: extra eyes, mouth, extra limbs, missing limbs, mirrored scratch, duplicat
 - R01-SIDE v001: owner approved in chat. Next: R01-BACK.
 
 - R01-BACK v001: rear 180-degree view rendered 2026-12-13 in chat, based on the three approved R01 views. Pending owner approval. Rear seam and panel details are inferred, not independently verified against a 3D model. Image remains in chat, not committed to public repo. Character reference progress: 4/4 rendered, 3/4 approved; next E01-WIDE after approval.
+
+- R01-BACK v001: owner approved in chat. All four core R01 views approved (4/4). Next: E01-WIDE. Image files remain in chat; only the production log is committed.

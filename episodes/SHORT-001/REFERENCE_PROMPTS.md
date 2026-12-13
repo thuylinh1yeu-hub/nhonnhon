@@ -89,7 +89,7 @@ Robot: extra eyes, mouth, extra limbs, missing limbs, mirrored scratch, duplicat
 | R01-34 | ChatGPT Image Generation | — | R01_34_v001.png | Approved by owner in chat |
 | R01-SIDE | ChatGPT Image Generation | — | R01_left_v001.png | Approved by owner in chat |
 | R01-BACK | ChatGPT Image Generation | — | R01_back_v001.png | Approved by owner in chat |
-| E01-WIDE | ChatGPT Image Generation | — | E01_wide_v002.png | Clean revision rendered in chat; awaiting approval |
+| E01-WIDE | ChatGPT Image Generation | — | E01_wide_v002.png | Approved by owner in chat |
 | E01-MEDIUM | — | — | E01_medium_v001.png | Pending |
 | E01-MACRO | — | — | E01_macro_v001.png | Pending |
 | E01-ALT | — | — | E01_alt_v001.png | Pending |
@@ -114,3 +114,5 @@ Robot: extra eyes, mouth, extra limbs, missing limbs, mirrored scratch, duplicat
 - E01-WIDE revision attempts after owner's 'ok' (interpreted as consent to remove vegetation): two outputs failed QA (extra vegetation and unwanted text/layout). Neither is accepted as a production reference. Keep E01-WIDE v001 as candidate only, pending explicit decision to accept original with vegetation or approve a clean revision. Environment approval remains 0/5; 1/5 master candidates rendered. No image files committed.
 
 - E01-WIDE v002: clean revision of original v001, rendered in chat on 2026-12-13; replaces failed revision attempts as current candidate. Pending owner approval. Image file remains in conversation, not committed to public repo. Environment approval 0/5; next E01-MEDIUM after approval.
+
+- E01-WIDE v002: owner approved in chat. Master environment locked; v001 and failed revisions are superseded. Environment approval 1/5; next E01-MEDIUM using v002. Image remains in chat, not committed to the repository.

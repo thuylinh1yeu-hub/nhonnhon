@@ -1,5 +1,5 @@
 id,title,status,duration_seconds,next_action,owner,notes
-SHORT-001,Chu robot va mam xanh,GENERATING,30,Tao keyframe S06,,9 reference da duyet; 5/6 keyframe duyet
+SHORT-001,Chu robot va mam xanh,GENERATING,30,Render va duyet S01 take01,,9 reference duyet; 6/6 keyframe duyet; 6/6 motion prompt; 0/6 video render
 SHORT-002,Giot mua cuoi cung,IDEA,,Viet kich ban,,
 SHORT-003,Chiec bong tinh nghich,IDEA,,Viet kich ban,,
 SHORT-004,Chiec cua ti hon,IDEA,,Viet kich ban,,

@@ -1,7 +1,12 @@
 # SHORT-001 — Chú robot và mầm xanh
-Trạng thái: STORYBOARD — chưa tạo ảnh hay video. Định dạng: truyện gốc không lời, 30 giây, 9:16. Mục tiêu: thử cảm xúc thị giác và khả năng nhất quán nhân vật.
+Trạng thái: STORYBOARD — hồ sơ thiết kế và 9 prompt reference đã soạn, chờ render và duyệt; chưa tạo ảnh hay video. Định dạng: truyện gốc không lời, 30 giây, 9:16. Mục tiêu: thử cảm xúc thị giác và khả năng nhất quán nhân vật.
 ## Câu chuyện
 Giữa đô thị bỏ hoang, robot nhỏ tìm thấy mầm cây đang héo. Nó che nắng và trao giọt nước cuối cùng. Mầm hồi phục; robot nhìn về phía bình minh.
+## Hồ sơ thiết kế
+- [Character Reference Sheet R01](CHARACTER_REFERENCE.md)
+- [Environment Reference Sheet E01](ENVIRONMENT_REFERENCE.md)
+- [9 prompt reference](REFERENCE_PROMPTS.md)
+
 ## Reference lock (tạo và duyệt trước các shot)
 R01: small rounded ivory service robot, single cyan circular eye centered on black visor, two short arms, two stubby legs, one orange scratch on left shoulder, no text, no logo.
 E01: abandoned futuristic city, cracked concrete, muted teal-gray palette, sparse dust, small green seedling rooted in crack, warm dawn sunlight from screen right.

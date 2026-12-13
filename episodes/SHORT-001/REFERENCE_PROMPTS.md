@@ -1,0 +1,96 @@
+# SHORT-001 — Reference generation prompts v1.0
+
+9 prompt độc lập bằng tiếng Anh; copy nguyên khối từng prompt. Đây là bản thiết kế chờ duyệt, chưa render. Công cụ chưa được chọn; dùng image reference nếu hỗ trợ, lưu model/version/seed nếu có. Seed không bảo đảm nhất quán.
+
+## R01-FRONT
+- File: `R01_front_v001.png`
+- Reference input: Không có; đây là ảnh gốc.
+
+```text
+A single small rounded ivory service robot R01, original stylized cinematic 3D animation, compact child-sized silhouette, rounded head integrated into torso, glossy near-black front visor with exactly one centered circular cyan eye, two short articulated arms with simple rounded grippers, two stubby legs with rounded feet, exactly one diagonal orange scratch on the robot's anatomical left shoulder, matte warm ivory shell, subtle edge wear. No mouth, eyebrows, text, logos or accessories. Straight-on orthographic front view, neutral standing pose with both feet on the same baseline, arms slightly away from torso, eye facing camera. The robot's anatomical left shoulder appears on the viewer's right; show the orange scratch there only. Neutral light gray seamless studio background, diffuse neutral lighting, soft contact shadow, no dramatic perspective, full body centered with ample margin, square 1:1 reference image.
+```
+
+## R01-34
+- File: `R01_34_v001.png`
+- Reference input: R01-FRONT đã duyệt.
+
+```text
+A single small rounded ivory service robot R01, original stylized cinematic 3D animation, compact child-sized silhouette, rounded head integrated into torso, glossy near-black front visor with exactly one centered circular cyan eye, two short articulated arms with simple rounded grippers, two stubby legs with rounded feet, exactly one diagonal orange scratch on the robot's anatomical left shoulder, matte warm ivory shell, subtle edge wear. No mouth, eyebrows, text, logos or accessories. Three-quarter front view, camera rotated approximately 45 degrees toward the robot's left side so the scratched shoulder is visible. Same neutral pose, no mirroring. Neutral light gray seamless studio background, diffuse neutral lighting, soft contact shadow, no dramatic perspective, full body centered with ample margin, square 1:1 reference image. Preserve the exact silhouette, seams, proportions and materials of the approved front image.
+```
+
+## R01-SIDE
+- File: `R01_left_v001.png`
+- Reference input: R01-FRONT + R01-34.
+
+```text
+A single small rounded ivory service robot R01, original stylized cinematic 3D animation, compact child-sized silhouette, rounded head integrated into torso, glossy near-black front visor with exactly one centered circular cyan eye, two short articulated arms with simple rounded grippers, two stubby legs with rounded feet, exactly one diagonal orange scratch on the robot's anatomical left shoulder, matte warm ivory shell, subtle edge wear. No mouth, eyebrows, text, logos or accessories. True orthographic left-side profile, camera on the robot's anatomical left, show the one orange shoulder scratch and the visor's side contour; the cyan eye may be partly hidden by perspective, never add an eye to the side. Same standing pose. Neutral light gray seamless studio background, diffuse neutral lighting, soft contact shadow, no dramatic perspective, full body centered with ample margin, square 1:1 reference image. Preserve the exact silhouette, seams, proportions and materials of the approved front image.
+```
+
+## R01-BACK
+- File: `R01_back_v001.png`
+- Reference input: R01-FRONT + R01-34 + R01-SIDE.
+
+```text
+A single small rounded ivory service robot R01, original stylized cinematic 3D animation, compact child-sized silhouette, rounded head integrated into torso, glossy near-black front visor with exactly one centered circular cyan eye, two short articulated arms with simple rounded grippers, two stubby legs with rounded feet, exactly one diagonal orange scratch on the robot's anatomical left shoulder, matte warm ivory shell, subtle edge wear. No mouth, eyebrows, text, logos or accessories. True orthographic rear view of exactly the same robot, neutral standing pose, plain rear ivory shell with restrained seam details consistent with the side view. The front visor and cyan eye are fully hidden from behind. The robot's left shoulder is on viewer's left; scratch visible only if its original placement wraps into view. No invented rear lights or extra panels. Neutral light gray seamless studio background, diffuse neutral lighting, soft contact shadow, no dramatic perspective, full body centered with ample margin, square 1:1 reference image. Preserve the exact silhouette, seams, proportions and materials of the approved front image.
+```
+
+## E01-WIDE
+- File: `E01_wide_v001.png`
+- Reference input: Không có; đây là ảnh gốc của địa điểm.
+
+```text
+E01, an abandoned futuristic pedestrian plaza, original stylized cinematic 3D animation, matte weathered concrete, muted teal-gray buildings, sparse airborne dust, no humans or animals, no signage. One small seedling with exactly two slightly wilted green leaves rooted in a Y-shaped crack in the dry concrete; a low rectangular concrete bench behind and to the left of the seedling, a tall rounded-corner building to the rear left, a narrow gap between two buildings at the rear right. Warm golden dawn from the physical east, camera-right in the master view. Quiet, hopeful melancholy, tactile matte materials, soft cinematic lighting. Wide vertical 9:16 establishing view, camera facing into the plaza, foreground seedling clearly readable near lower center, bench on mid-left, tall rounded building behind left, sunrise through gap at rear right. Open ground for R01, no robot yet. Deep perspective, moderately wide lens, readable silhouettes, soft dust, no extra vegetation.
+```
+
+## E01-MEDIUM
+- File: `E01_medium_v001.png`
+- Reference input: E01-WIDE đã duyệt.
+
+```text
+E01, an abandoned futuristic pedestrian plaza, original stylized cinematic 3D animation, matte weathered concrete, muted teal-gray buildings, sparse airborne dust, no humans or animals, no signage. One small seedling with exactly two slightly wilted green leaves rooted in a Y-shaped crack in the dry concrete; a low rectangular concrete bench behind and to the left of the seedling, a tall rounded-corner building to the rear left, a narrow gap between two buildings at the rear right. Warm golden dawn from the physical east, camera-right in the master view. Quiet, hopeful melancholy, tactile matte materials, soft cinematic lighting. Low ground-level medium shot of the exact same Y-shaped crack and two-leaf seedling, camera on the same side of the action axis as the master, leave open space to the left for a kneeling robot, bench and buildings softly recognizable behind, warm light from frame right. Vertical 9:16, moderate depth of field, no robot.
+```
+
+## E01-MACRO
+- File: `E01_macro_v001.png`
+- Reference input: E01-WIDE + E01-MEDIUM.
+
+```text
+E01, an abandoned futuristic pedestrian plaza, original stylized cinematic 3D animation, matte weathered concrete, muted teal-gray buildings, sparse airborne dust, no humans or animals, no signage. One small seedling with exactly two slightly wilted green leaves rooted in a Y-shaped crack in the dry concrete; a low rectangular concrete bench behind and to the left of the seedling, a tall rounded-corner building to the rear left, a narrow gap between two buildings at the rear right. Warm golden dawn from the physical east, camera-right in the master view. Quiet, hopeful melancholy, tactile matte materials, soft cinematic lighting. Extreme close-up of the same Y-shaped concrete crack, dark dry soil at the stem base, two slightly wilted leaves at upper frame if visible, exact crack geometry, subtle concrete grains, shallow depth of field, golden rim light from camera-right. Do not expose buried roots, add water, or add new plants. Vertical 9:16.
+```
+
+## E01-ALT
+- File: `E01_alt_v001.png`
+- Reference input: E01-WIDE + E01-MEDIUM.
+
+```text
+E01, an abandoned futuristic pedestrian plaza, original stylized cinematic 3D animation, matte weathered concrete, muted teal-gray buildings, sparse airborne dust, no humans or animals, no signage. One small seedling with exactly two slightly wilted green leaves rooted in a Y-shaped crack in the dry concrete; a low rectangular concrete bench behind and to the left of the seedling, a tall rounded-corner building to the rear left, a narrow gap between two buildings at the rear right. Warm golden dawn from the physical east, camera-right in the master view. Quiet, hopeful melancholy, tactile matte materials, soft cinematic lighting. Alternate view from a camera offset approximately 30 degrees to the left of the master, on the same side of the action axis, showing the identical plaza layout, bench, rounded building, gap and Y-shaped crack in geometrically plausible perspective. Keep sun fixed in world space and on the right side of frame for this camera, do not mirror or relocate landmarks. Vertical 9:16.
+```
+
+## E01-LIGHT
+- File: `E01_light_v001.png`
+- Reference input: E01-WIDE đã duyệt.
+
+```text
+E01, an abandoned futuristic pedestrian plaza, original stylized cinematic 3D animation, matte weathered concrete, muted teal-gray buildings, sparse airborne dust, no humans or animals, no signage. One small seedling with exactly two slightly wilted green leaves rooted in a Y-shaped crack in the dry concrete; a low rectangular concrete bench behind and to the left of the seedling, a tall rounded-corner building to the rear left, a narrow gap between two buildings at the rear right. Warm golden dawn from the physical east, camera-right in the master view. Quiet, hopeful melancholy, tactile matte materials, soft cinematic lighting. Lighting key of the identical master composition, emphasizing cool ambient fill, warm golden east sunlight entering from camera-right and long soft shadows extending toward camera-left. Preserve all architecture, seedling position and materials; no change of time of day, no split-screen, no labels. Vertical 9:16.
+```
+
+## Negative / constraint chung
+Robot: extra eyes, mouth, extra limbs, missing limbs, mirrored scratch, duplicated scratch, color shift, changed proportions, text, watermark, logos. Bối cảnh: extra plants, duplicated seedling, altered landmarks, mirrored layout, heavy rubble, neon, people, animals, text, watermark. Nếu công cụ không hỗ trợ negative prompt, ghi thành câu yêu cầu tránh trong prompt chính. Không ép nhìn thấy chi tiết bị khuất.
+
+## Trình tự
+1. Tạo và duyệt R01-FRONT; dùng chính ảnh này làm reference cho 3 góc còn lại. Duyệt cả 4 trước khi dùng.
+2. Tạo và duyệt E01-WIDE; dùng ảnh master và ảnh medium đã duyệt cho các góc phụ. Không dùng lật ngang để thay góc máy.
+3. Kiểm tra hình học, màu, dấu xước theo bên cơ thể, vị trí cây/bench/toà nhà, ánh sáng cố định trong không gian. Chỉ sau khi duyệt mới tạo keyframe S01–S06. Ảnh vuông cho robot; 9:16 cho bối cảnh; ảnh shot luôn 9:16. Giữ asset cục bộ theo .gitignore, ghi đường dẫn và quyền sử dụng; repo public.
+
+## Nhật ký duyệt
+| ID | Model/version | Seed (nếu có) | File / version | Duyệt |
+|---|---|---|---|---|
+| R01-FRONT | — | — | R01_front_v001.png | Pending |
+| R01-34 | — | — | R01_34_v001.png | Pending |
+| R01-SIDE | — | — | R01_left_v001.png | Pending |
+| R01-BACK | — | — | R01_back_v001.png | Pending |
+| E01-WIDE | — | — | E01_wide_v001.png | Pending |
+| E01-MEDIUM | — | — | E01_medium_v001.png | Pending |
+| E01-MACRO | — | — | E01_macro_v001.png | Pending |
+| E01-ALT | — | — | E01_alt_v001.png | Pending |
+| E01-LIGHT | — | — | E01_light_v001.png | Pending |

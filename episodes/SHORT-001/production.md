@@ -1,5 +1,5 @@
 # SHORT-001 — Chú robot và mầm xanh
-Trạng thái: GENERATING — 9/9 ảnh tham chiếu đã duyệt; S01 composite v004 đã được chủ dự án duyệt; S02 có 2 bản thử chưa đạt QA; 1/6 keyframe được duyệt. Định dạng: truyện gốc không lời, 30 giây, 9:16. Mục tiêu: thử cảm xúc thị giác và khả năng nhất quán nhân vật.
+Trạng thái: GENERATING — 9/9 ảnh tham chiếu đã duyệt; S01 composite v004 đã được chủ dự án duyệt; S02 có bản composite v004 chờ duyệt; 1/6 keyframe được duyệt. Định dạng: truyện gốc không lời, 30 giây, 9:16. Mục tiêu: thử cảm xúc thị giác và khả năng nhất quán nhân vật.
 ## Câu chuyện
 Giữa đô thị bỏ hoang, robot nhỏ tìm thấy mầm cây đang héo. Nó che nắng và trao giọt nước cuối cùng. Mầm hồi phục; robot nhìn về phía bình minh.
 ## Hồ sơ thiết kế
@@ -51,7 +51,7 @@ Kịch bản/prompt gốc được soạn cho dự án; ảnh tham chiếu và �
 | Shot | Status | Version |
 |---|---|---|
 | S01 | Approved by owner in chat | v004 (composite) |
-| S02 | Drafts rendered; revision required | v001, v002 |
+| S02 | Composite rendered; awaiting owner approval | v004 (v001–v003 not selected) |
 | S03–S06 | Pending | — |
 
 S01 QA 2026-12-13: all three generated drafts fail the approved R01 identity and wide establishing composition. Robot appears oversized and cropped in foreground; incorrect side lighting rings/visor, panel design and accessories in drafts. Do not use any as official keyframe. Next attempt must use actual approved R01-FRONT/34 and E01-WIDE v002 inputs, keep full-body robot small in middle distance, two dry leaves in foreground, no extra shoots, no text; do not use rejected drafts as visual reference. Consider separate character/environment compositing or a controlled 3D workflow if identity continues to drift. No image files uploaded to repository.
@@ -64,3 +64,6 @@ S01 QA 2026-12-13: all three generated drafts fail the approved R01 identity and
 - R01-KNEELING pose study (2026-12-13): two standalone studio renders generated in chat for S02 compositing. v002 is a candidate only; shoulder-side continuity still appears reversed relative to approved R01-34, and torso/neck details differ. Requires correction or explicit owner acceptance before compositing. S02 remains unapproved; no image files committed.
 
 - R01-KNEELING v002: owner accepted in chat after QA caveats were disclosed. Approved as a pose/compositing candidate for S02 only, not a replacement for the canonical R01 turnaround. Correct shoulder marking and neck/torso continuity as feasible in S02; remove extra shoots and dew before watering. S02 itself remains unapproved. Image remains in chat, not committed.
+
+- S02 v003: AI scene draft rendered in chat, not selected because of extra shoots and identity drift.
+- S02 composite v004 (2026-12-13): direct pixel compositing of accepted R01-KNEELING v002 onto approved E01-WIDE v002, cropped to a medium framing, with warm color adjustment and approximate contact/cast shadow. File SHORT-001_S02_composite_v004.png, 1080x1920 PNG. No added plants or water droplets; the clean master is used. Retains accepted pose's shoulder-side/neck caveat rather than redesigning character; shadow and perspective are approximate 2D. Awaiting owner approval. 2/6 keyframes have review candidates, 1/6 approved. No image files committed.

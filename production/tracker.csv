@@ -1,5 +1,5 @@
 id,title,status,duration_seconds,next_action,owner,notes
-SHORT-001,Chu robot va mam xanh,GENERATING,30,Chinh sua keyframe S02,,9 reference da duyet; 1/6 keyframe duyet; S02 chua dat QA
+SHORT-001,Chu robot va mam xanh,GENERATING,30,Duyet S02 composite v004,,9 reference da duyet; 2/6 keyframe candidate; 1/6 duyet
 SHORT-002,Giot mua cuoi cung,IDEA,,Viet kich ban,,
 SHORT-003,Chiec bong tinh nghich,IDEA,,Viet kich ban,,
 SHORT-004,Chiec cua ti hon,IDEA,,Viet kich ban,,

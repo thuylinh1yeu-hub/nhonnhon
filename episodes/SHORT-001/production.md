@@ -1,5 +1,5 @@
 # SHORT-001 — Chú robot và mầm xanh
-Trạng thái: GENERATING — 9/9 ảnh tham chiếu đã duyệt; S01 đã thử tạo 3 lần nhưng chưa đạt QA; 0/6 keyframe được duyệt. Định dạng: truyện gốc không lời, 30 giây, 9:16. Mục tiêu: thử cảm xúc thị giác và khả năng nhất quán nhân vật.
+Trạng thái: GENERATING — 9/9 ảnh tham chiếu đã duyệt; S01 có bản composite v004 chờ duyệt sau 3 lần tạo AI không đạt QA; 0/6 keyframe được duyệt. Định dạng: truyện gốc không lời, 30 giây, 9:16. Mục tiêu: thử cảm xúc thị giác và khả năng nhất quán nhân vật.
 ## Câu chuyện
 Giữa đô thị bỏ hoang, robot nhỏ tìm thấy mầm cây đang héo. Nó che nắng và trao giọt nước cuối cùng. Mầm hồi phục; robot nhìn về phía bình minh.
 ## Hồ sơ thiết kế
@@ -50,7 +50,9 @@ Kịch bản/prompt gốc được soạn cho dự án; ảnh tham chiếu và �
 ## Keyframe production log
 | Shot | Status | Version |
 |---|---|---|
-| S01 | QA failed; retry required | 3 draft attempts |
+| S01 | Composite rendered; awaiting owner approval | v004 (3 AI drafts rejected) |
 | S02–S06 | Pending | — |
 
 S01 QA 2026-12-13: all three generated drafts fail the approved R01 identity and wide establishing composition. Robot appears oversized and cropped in foreground; incorrect side lighting rings/visor, panel design and accessories in drafts. Do not use any as official keyframe. Next attempt must use actual approved R01-FRONT/34 and E01-WIDE v002 inputs, keep full-body robot small in middle distance, two dry leaves in foreground, no extra shoots, no text; do not use rejected drafts as visual reference. Consider separate character/environment compositing or a controlled 3D workflow if identity continues to drift. No image files uploaded to repository.
+
+- S01 composite v004 (2026-12-13): owner agreed to direct compositing. Extracted silhouette from approved R01-FRONT v001, resized and composited on approved E01-WIDE v002; adjusted lighting tint and added contact/cast shadow. Export 1080x1920 PNG, SHORT-001_S01_composite_v004.png. Robot retains source design, full body in middle distance; foreground seedling and background preserved. Robot pose is front-facing; eye direction and shadow are approximations, not a 3D render. Pending owner approval. Image available in conversation only, not committed. Do not proceed as approved until owner confirms.

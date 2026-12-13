@@ -1,5 +1,5 @@
 id,title,status,duration_seconds,next_action,owner,notes
-SHORT-001,Chu robot va mam xanh,STORYBOARD,30,Tao va duyet 9 reference views,,Da soan prompt; chua tao media
+SHORT-001,Chu robot va mam xanh,GENERATING,30,Tao lai keyframe S01 dung R01,,9 reference da duyet; 0/6 keyframe duyet; S01 chua dat QA
 SHORT-002,Giot mua cuoi cung,IDEA,,Viet kich ban,,
 SHORT-003,Chiec bong tinh nghich,IDEA,,Viet kich ban,,
 SHORT-004,Chiec cua ti hon,IDEA,,Viet kich ban,,

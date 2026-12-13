@@ -110,3 +110,5 @@ Robot: extra eyes, mouth, extra limbs, missing limbs, mirrored scratch, duplicat
 - R01-BACK v001: owner approved in chat. All four core R01 views approved (4/4). Next: E01-WIDE. Image files remain in chat; only the production log is committed.
 
 - E01-WIDE v001: vertical 9:16 master environment rendered in chat on 2026-12-13, pending owner approval. QA exception: extra moss and vines appeared on architecture and pavement despite the no-extra-vegetation guideline; owner should review before locking the master. Image remains in chat, not committed to public repo. Next: E01-MEDIUM after master approval or correction.
+
+- E01-WIDE revision attempts after owner's 'ok' (interpreted as consent to remove vegetation): two outputs failed QA (extra vegetation and unwanted text/layout). Neither is accepted as a production reference. Keep E01-WIDE v001 as candidate only, pending explicit decision to accept original with vegetation or approve a clean revision. Environment approval remains 0/5; 1/5 master candidates rendered. No image files committed.

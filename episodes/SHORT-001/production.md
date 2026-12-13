@@ -60,3 +60,5 @@ S01 QA 2026-12-13: all three generated drafts fail the approved R01 identity and
 
 - S01 composite v004: approved by owner in chat. Locked for production.
 - S02 (05–10s), 2026-12-13: two vertical drafts rendered in chat. v001 is the closer candidate (compact robot and single circular cyan eye); orange scratch appears on the wrong shoulder for the shown angle, and extra shoots at the plant base violate the continuity lock. v002 rejected: robot redesigned with two cyan eyes, side ring and different limbs. Neither draft approved. Next: correct v001 with the approved R01 character design and E01-WIDE v002 as master, or generate a separate kneeling pose before compositing. Do not use v002 as reference. All images remain in chat; no image files committed.
+
+- R01-KNEELING pose study (2026-12-13): two standalone studio renders generated in chat for S02 compositing. v002 is a candidate only; shoulder-side continuity still appears reversed relative to approved R01-34, and torso/neck details differ. Requires correction or explicit owner acceptance before compositing. S02 remains unapproved; no image files committed.

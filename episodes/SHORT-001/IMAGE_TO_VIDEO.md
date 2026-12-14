@@ -105,3 +105,20 @@ Hard cut tại 5, 10, 15, 20, 25 giây; không chồng hình làm giảm thời 
 | S04 | Approved | Ready | Not rendered | Pending |
 | S05 | Approved | Ready | Not rendered | Pending |
 | S06 | Approved | Ready | Not rendered | Pending |
+
+## Google Flow / Veo — S01 provider-specific render plan (2026-12-14)
+Owner selected Google Veo. Use Flow, Frames to Video: First, Veo 3.1 Lite if available on the account, portrait 9:16, 6 seconds, one output. Trim to 5 seconds in post; Lite standard generation is 720p, master target remains 1080x1920. Google Help lists 4/6/8 seconds for Lite and retirement of Fast/Quality on Flow from December 5, 2026. Check UI/credits before generating. Start frame: approved SHORT-001_S01_composite_v004.png; no end frame. The source is in chat, not the public repo. Keep generated audio separate/mute in editing if needed.
+
+### S01 Veo prompt v002
+```text
+One continuous shot. Animate the supplied start frame without redesigning it. A very slow, smooth camera push-in toward the foreground seedling, with minimal perspective change. R01 remains standing in the same place in the middle distance, almost motionless, making only a subtle forward inclination near the middle of the shot. A faint breeze gently moves the two existing leaves. Keep the robot's exact silhouette, single round cyan eye, ivory shell and existing orange shoulder mark unchanged. Preserve the concrete bench, buildings, Y-shaped crack and warm sunrise from screen right. Stable exposure and shadows. Settle into a quiet held composition at the end. Natural faint wind only, no dialogue or music. No cuts, walking, new objects, additional vegetation, character morphing or camera shake.
+```
+
+### S01 fallback prompt — camera only plus leaf motion
+```text
+A single continuous shot with a very subtle straight camera push-in toward the seedling. The robot remains completely still in its original pose. Only the two existing leaves move slightly in a faint breeze. Preserve all geometry, colors, lighting and character details from the supplied first frame. Stable composition, no scene changes, no dialogue or music.
+```
+
+QA: compare start/middle/end to approved image, inspect eye count, silhouette, shoulder mark, plant leaf count, bench and crack, shadows, camera stability; reject identity drift. If generation fails twice, use 2D push-in on approved composite rather than more credits. Save raw clip as SHORT-001_S01_veo_take01.mp4; trim to five seconds and store approved take separately. Check platform watermark policy before publishing; do not remove required marks. No generation or credit spend performed by ChatGPT. Render pending.
+
+Official sources: https://support.google.com/flow/answer/16352836 ; https://support.google.com/flow/answer/16353334 ; https://docs.cloud.google.com/gemini/platform/models/video/best-practice ; https://support.google.com/flow/answer/16353333 .
